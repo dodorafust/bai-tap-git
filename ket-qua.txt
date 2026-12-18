@@ -1,0 +1,10 @@
+=== BAI TAP 1: NOI DUNG .git/config ===
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+
+=== BAI TAP 2: KIEM TRA REMOTE ===
+origin	https://github.com/octocat/Spoon-Knife.git (fetch)
+origin	https://github.com/octocat/Spoon-Knife.git (push)
